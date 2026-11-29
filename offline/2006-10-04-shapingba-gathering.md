@@ -94,21 +94,21 @@
 
 ## 三、照片與視頻截圖
 
-【本人保存的材料】圖中人物只依本人說明標註，不憑相貌辨認。圖片上和圖檔名稱中的 2005-05-04 是相機日期，本人判斷有誤；為便於對照原始資料，予以保留。
+【本人保存的材料】圖中人物只依本人說明標註，不憑相貌辨認。圖檔名稱已依本人判斷的聚會日期改為 2006-10-04，圖片內容未改。圖片上的 2005-05-04 是相機日期，本人判斷有誤，保留原樣。
 
-![照片與視頻檔案縮略圖](../images/2005-05-04-shapingba-02-file-thumbnails.png)
+![照片與視頻檔案縮略圖](../images/2006-10-04-shapingba-02-file-thumbnails.png)
 
 *圖 1：本人保存的檔案縮略圖：RECO2018 為視頻，RECO2019 至 RECO2025 為七張照片。*
 
-<img src="../images/2005-05-04-shapingba-01-photo.jpg" alt="聚會原始照片" width="360">
+<img src="../images/2006-10-04-shapingba-01-photo.jpg" alt="聚會原始照片" width="360">
 
 *圖 2：聚會原始照片（原檔名記錄為 RECO2021.JPG）。畫面右下角印有 2005.05.04。*
 
-<img src="../images/2005-05-04-shapingba-03-video-hotpot.png" alt="視頻截圖中的火鍋" width="360">
+<img src="../images/2006-10-04-shapingba-03-video-hotpot.png" alt="視頻截圖中的火鍋" width="360">
 
 *圖 3：視頻截圖，當天吃的火鍋。*
 
-<img src="../images/2005-05-04-shapingba-04-video-hanfeng.png" alt="視頻截圖中的漢風" width="360">
+<img src="../images/2006-10-04-shapingba-04-video-hanfeng.png" alt="視頻截圖中的漢風" width="360">
 
 *圖 4：視頻截圖，拍攝者漢風（依本人說明）。他沒有照片，以截圖補充。*
 
