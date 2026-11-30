@@ -20,6 +20,7 @@
 | 2004-10-10 | 線上 | [從金庸小說到漢服：歷史觀念形成與早期思考](online/2004-history-view-awakening.md) | 已完成 |
 | 2005-04-24 | 線上 | [第一次尋找漢服](online/2005-first-hanfu-inquiry.md) | 已完成 |
 | 2005-06-13 | 線下（重慶） | [第一次穿漢服](offline/2005-06-13-first-hanfu.md) | 已完成 |
+| 2005-07-20 | 線下（成都） | [第一次穿漢服上街：成都武侯祠](offline/2005-07-20-chengdu-wuhouci.md) | 已完成 |
 | 2005-10-29 | 線下（德陽） | [德陽孔廟冠禮](offline/2005-10-29-deyang-coming-of-age.md) | 整理中 |
 | 2006（春節期間） | 線下（重慶） | [重慶漢服活動與媒體報導](offline/2006-chongqing-event.md)（報導刊於 2006-02-07） | 整理中 |
 | 2006（約） | 線上 | [一段 QQ 群聊記錄](online/2006-qq-group-chat.md) | 已完成 |
@@ -33,6 +34,7 @@
 記錄成人禮、漢服外出、聚會、公共活動、媒體採訪及跨地域交流。
 
 - [第一次穿漢服（2005 年 6 月 13 日）](offline/2005-06-13-first-hanfu.md)
+- [第一次穿漢服上街：成都武侯祠（2005 年 7 月 20 日）](offline/2005-07-20-chengdu-wuhouci.md)
 - [德陽孔廟冠禮（2005 年 10 月 29 日）](offline/2005-10-29-deyang-coming-of-age.md)
 - [2006 年重慶漢服活動與媒體報導](offline/2006-chongqing-event.md)
 - [重慶沙坪壩的一次漢服圈聚會（2006 年 10 月 4 日）](offline/2006-10-04-shapingba-gathering.md)
