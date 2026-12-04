@@ -22,8 +22,7 @@
 | 2005-06-13 | 線下（重慶） | [第一次穿漢服](offline/2005-06-13-first-hanfu.md) | 已完成 |
 | 2005-07-20 | 線下（成都） | [第一次穿漢服上街：成都武侯祠](offline/2005-07-20-chengdu-wuhouci.md) | 已完成 |
 | 2005-07-21 | 線下（廣漢） | [廣漢三星堆之行](offline/2005-07-21-guanghan-sanxingdui.md) | 已完成 |
-| 2005-10-29 | 線下（德陽） | [德陽孔廟祭孔及前一晚](offline/2005-10-29-deyang-confucius-ceremony.md) | 整理中 |
-| 2005-10-29 | 線下（德陽） | [德陽孔廟冠禮](offline/2005-10-29-deyang-coming-of-age.md) | 整理中 |
+| 2005-10-29 | 線下（德陽） | [德陽孔廟祭孔與冠禮（含前一晚）](offline/2005-10-29-deyang-confucius-temple.md) | 整理中 |
 | 2006（春節期間） | 線下（重慶） | [重慶漢服活動與媒體報導](offline/2006-chongqing-event.md)（報導刊於 2006-02-07） | 整理中 |
 | 2006（約） | 線上 | [一段 QQ 群聊記錄](online/2006-qq-group-chat.md) | 已完成 |
 | 2006-10-04 | 線下（重慶） | [沙坪壩的一次漢服圈聚會](offline/2006-10-04-shapingba-gathering.md) | 已完成 |
@@ -38,8 +37,7 @@
 - [第一次穿漢服（2005 年 6 月 13 日）](offline/2005-06-13-first-hanfu.md)
 - [第一次穿漢服上街：成都武侯祠（2005 年 7 月 20 日）](offline/2005-07-20-chengdu-wuhouci.md)
 - [廣漢三星堆之行（2005 年 7 月 21 日）](offline/2005-07-21-guanghan-sanxingdui.md)
-- [德陽孔廟祭孔（2005 年 10 月 29 日）及前一晚](offline/2005-10-29-deyang-confucius-ceremony.md)
-- [德陽孔廟冠禮（2005 年 10 月 29 日）](offline/2005-10-29-deyang-coming-of-age.md)
+- [德陽孔廟祭孔與冠禮（2005 年 10 月 29 日，含前一晚）](offline/2005-10-29-deyang-confucius-temple.md)
 - [2006 年重慶漢服活動與媒體報導](offline/2006-chongqing-event.md)
 - [重慶沙坪壩的一次漢服圈聚會（2006 年 10 月 4 日）](offline/2006-10-04-shapingba-gathering.md)
 - [2006 年底至 2007 年新加坡交流線索](offline/2006-2007-singapore-contact.md)
