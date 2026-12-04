@@ -3,7 +3,7 @@
 <!-- 檔名：YYYY-MM-DD-short-name.md，放入 online/ 或 offline/。
      日期不全時寫 YYYY-MM 或 YYYY。沒有內容的段落直接刪除。 -->
 
-| 項目 | 內容 |
+| 項目&emsp;&emsp;&emsp;&emsp; | 內容 |
 |---|---|
 | 事件日期 | YYYY-MM-DD（精確 / 約略 / 待核） |
 | 類型 | 線上 / 線下（城市；海外寫「國家・城市」） |
