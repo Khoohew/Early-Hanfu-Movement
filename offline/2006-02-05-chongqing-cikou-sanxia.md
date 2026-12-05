@@ -1,6 +1,6 @@
 # 重慶磁器口與三峽廣場的漢服聚會及媒體報道（2006 年 2 月 5 日）
 
-| 項目&nbsp;<img src="../images/table-spacer.png" width="100" height="1" alt=""> | 內容 |
+| 項&#8288;目&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 內容 |
 |:---|:---|
 | 事件日期 | 2006-02-05（大年初八，星期日） |
 | 類型 | 線下（重慶） |
