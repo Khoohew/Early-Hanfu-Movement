@@ -28,6 +28,7 @@
 | 2006-02-10 | 線下（重慶） | [歌樂山漢服生日聚會及三家媒體報道](offline/2006-02-10-geleshan-birthday-gathering.md) | 已完成 |
 | 2006-03-18 | 線下（重慶） | [重慶花朝節活動及《重慶時報》報道](offline/2006-03-18-chongqing-huazhao.md) | 已完成 |
 | 2006-04-14 | 線下（重慶） | [沙坪壩小聚會：從重慶師範大學走到沙坪公園](offline/2006-04-14-shapingba-xiaoju.md) | 已完成 |
+| 2006-05-03 至 05-04 | 線下（重慶·合川） | [合川釣魚城祭祀：漢服祭釣魚城英烈](offline/2006-05-03-hechuan-diaoyucheng.md) | 已完成 |
 | 2006（約） | 線上 | [一段 QQ 群聊記錄](online/2006-qq-group-chat.md) | 已完成 |
 | 2006-10-04 | 線下（重慶） | [沙坪壩的一次漢服圈聚會](offline/2006-10-04-shapingba-gathering.md) | 已完成 |
 | 2007-04-04 | 線上 | [漢服奧運服飾禮儀倡議](online/2007-hanfu-olympics-initiative.md) | 已完成 |
@@ -47,6 +48,7 @@
 - [歌樂山漢服生日聚會及三家媒體報道（2006 年 2 月 10 日）](offline/2006-02-10-geleshan-birthday-gathering.md)
 - [重慶花朝節活動及《重慶時報》報道（2006 年 3 月 18 日）](offline/2006-03-18-chongqing-huazhao.md)
 - [沙坪壩小聚會：從重慶師範大學走到沙坪公園（2006 年 4 月 14 日）](offline/2006-04-14-shapingba-xiaoju.md)
+- [合川釣魚城祭祀：漢服祭釣魚城英烈（2006 年 5 月 3 日至 4 日）](offline/2006-05-03-hechuan-diaoyucheng.md)
 - [重慶沙坪壩的一次漢服圈聚會（2006 年 10 月 4 日）](offline/2006-10-04-shapingba-gathering.md)
 - [2006 年底至 2007 年新加坡交流線索](offline/2006-2007-singapore-contact.md)
 - [媒體報道索引：重慶漢服活動](offline/media-coverage.md)
