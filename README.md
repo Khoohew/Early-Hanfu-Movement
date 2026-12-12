@@ -30,6 +30,7 @@
 | 2006-03-23 至 26 | 線下（成都） | [成都之行：住在朱大哥家](offline/2006-03-23-chengdu-trip.md) | 已完成 |
 | 2006-04-14 | 線下（重慶） | [沙坪壩小聚會：從重慶師範大學走到沙坪公園](offline/2006-04-14-shapingba-xiaoju.md) | 已完成 |
 | 2006-05-03 至 04 | 線下（合川） | [合川釣魚城祭祀：漢服祭釣魚城英烈](offline/2006-05-03-hechuan-diaoyucheng.md) | 已完成 |
+| 2006-05-25 | 線下（重慶） | [重師講座：穿漢服去聽講座](offline/2006-05-25-cqnu-lecture.md) | 已完成 |
 | 2006（約） | 線上 | [一段 QQ 群聊記錄](online/2006-qq-group-chat.md) | 已完成 |
 | 2006-10-04 | 線下（重慶） | [沙坪壩的一次漢服圈聚會](offline/2006-10-04-shapingba-gathering.md) | 已完成 |
 | 2007-04-04 | 線上 | [漢服奧運服飾禮儀倡議](online/2007-hanfu-olympics-initiative.md) | 已完成 |
@@ -51,6 +52,7 @@
 - [成都之行：住在朱大哥家，夜行、青羊宮、都江堰、錦裏、永陵（2006 年 3 月 23 日至 26 日）](offline/2006-03-23-chengdu-trip.md)
 - [沙坪壩小聚會：從重慶師範大學走到沙坪公園（2006 年 4 月 14 日）](offline/2006-04-14-shapingba-xiaoju.md)
 - [合川釣魚城祭祀：漢服祭釣魚城英烈（2006 年 5 月 3 日至 4 日）](offline/2006-05-03-hechuan-diaoyucheng.md)
+- [重慶師範大學講座：穿漢服去聽「長衫先生」的講座（2006 年 5 月 25 日）](offline/2006-05-25-cqnu-lecture.md)
 - [重慶沙坪壩的一次漢服圈聚會（2006 年 10 月 4 日）](offline/2006-10-04-shapingba-gathering.md)
 - [2006 年底至 2007 年新加坡交流線索](offline/2006-2007-singapore-contact.md)
 - [媒體報道索引：重慶漢服活動](offline/media-coverage.md)
