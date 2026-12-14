@@ -26,6 +26,7 @@
 | 2005-12-04 | 線下（重慶） | [重慶第一次線下活動：通遠門、解放碑、朝天門](offline/2005-12-04-chongqing-first-offline.md) | 已完成 |
 | 2006-02-05 | 線下（重慶） | [重慶磁器口與三峽廣場的漢服聚會及媒體報道](offline/2006-02-05-chongqing-cikou-sanxia.md) | 已完成 |
 | 2006-02-10 | 線下（重慶） | [歌樂山漢服生日聚會及三家媒體報道](offline/2006-02-10-geleshan-birthday-gathering.md) | 已完成 |
+| 2006-02-18 | 線下（重慶） | [朝天門與布料市場：漢風日記裡的一天](offline/2006-02-18-chaotianmen-cloth.md) | 已完成 |
 | 2006-03-18 | 線下（重慶） | [重慶花朝節活動及《重慶時報》報道](offline/2006-03-18-chongqing-huazhao.md) | 已完成 |
 | 2006-03-23 至 26 | 線下（成都） | [成都之行：住在朱大哥家](offline/2006-03-23-chengdu-trip.md) | 已完成 |
 | 2006-04-14 | 線下（重慶） | [沙坪壩小聚會：從重慶師範大學走到沙坪公園](offline/2006-04-14-shapingba-xiaoju.md) | 已完成 |
@@ -49,6 +50,7 @@
 - [重慶第一次線下活動：通遠門、解放碑、朝天門（2005 年 12 月 4 日）](offline/2005-12-04-chongqing-first-offline.md)
 - [重慶磁器口與三峽廣場的漢服聚會及媒體報道（2006 年 2 月 5 日）](offline/2006-02-05-chongqing-cikou-sanxia.md)
 - [歌樂山漢服生日聚會及三家媒體報道（2006 年 2 月 10 日）](offline/2006-02-10-geleshan-birthday-gathering.md)
+- [朝天門與布料市場：漢風日記裡的一天（2006 年 2 月 18 日）](offline/2006-02-18-chaotianmen-cloth.md)
 - [重慶花朝節活動及《重慶時報》報道（2006 年 3 月 18 日）](offline/2006-03-18-chongqing-huazhao.md)
 - [成都之行：住在朱大哥家，夜行、青羊宮、都江堰、錦裏、永陵（2006 年 3 月 23 日至 26 日）](offline/2006-03-23-chengdu-trip.md)
 - [沙坪壩小聚會：從重慶師範大學走到沙坪公園（2006 年 4 月 14 日）](offline/2006-04-14-shapingba-xiaoju.md)
