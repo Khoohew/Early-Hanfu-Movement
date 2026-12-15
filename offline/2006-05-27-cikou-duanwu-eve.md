@@ -1,4 +1,4 @@
-# 重慶磁器口：端午前夕的漢服活動（2006 年 5 月 27 日）
+# 重慶磁器口：端午前夕的漢服活動及《重慶晚報》報道（2006 年 5 月 27 日）
 
 | 項&#8288;目&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 內容 |
 |:---|:---|
