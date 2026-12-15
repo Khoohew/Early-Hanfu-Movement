@@ -33,6 +33,7 @@
 | 2006-05-03 至 04 | 線下（合川） | [合川釣魚城祭祀：漢服祭釣魚城英烈](offline/2006-05-03-hechuan-diaoyucheng.md) | 已完成 |
 | 2006-05-25 | 線下（重慶） | [重師講座：穿漢服去聽講座](offline/2006-05-25-cqnu-lecture.md) | 已完成 |
 | 2006-05-27 | 線下（重慶） | [磁器口端午前夕的漢服活動](offline/2006-05-27-cikou-duanwu-eve.md) | 已完成 |
+| 2006-05-31 | 線下（重慶） | [重慶大學竹林端午活動及兩家媒體報道](offline/2006-05-31-cqu-duanwu-bamboo.md) | 已完成 |
 | 2006（約） | 線上 | [一段 QQ 群聊記錄](online/2006-qq-group-chat.md) | 已完成 |
 | 2006-10-04 | 線下（重慶） | [沙坪壩的一次漢服圈聚會](offline/2006-10-04-shapingba-gathering.md) | 已完成 |
 | 2007-04-04 | 線上 | [漢服奧運服飾禮儀倡議](online/2007-hanfu-olympics-initiative.md) | 已完成 |
@@ -57,6 +58,7 @@
 - [合川釣魚城祭祀：漢服祭釣魚城英烈（2006 年 5 月 3 日至 4 日）](offline/2006-05-03-hechuan-diaoyucheng.md)
 - [重慶師範大學講座：穿漢服去聽「長衫先生」的講座（2006 年 5 月 25 日）](offline/2006-05-25-cqnu-lecture.md)
 - [重慶磁器口：端午前夕的漢服活動（2006 年 5 月 27 日）](offline/2006-05-27-cikou-duanwu-eve.md)
+- [重慶大學竹林端午節漢服活動及兩家媒體報道（2006 年 5 月 31 日）](offline/2006-05-31-cqu-duanwu-bamboo.md)
 - [重慶沙坪壩的一次漢服圈聚會（2006 年 10 月 4 日）](offline/2006-10-04-shapingba-gathering.md)
 - [2006 年底至 2007 年新加坡交流線索](offline/2006-2007-singapore-contact.md)
 - [媒體報道索引：重慶漢服活動](offline/media-coverage.md)
