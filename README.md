@@ -37,6 +37,7 @@
 | 2006-06-10 | 線下（重慶） | [沙坪壩家中的漢服小聚：穿漢服買菜做飯](offline/2006-06-10-shapingba-home-gathering.md) | 已完成 |
 | 2006-06-11 | 線下（重慶） | [沙坪壩家中化妝與漢服禮儀復原拍攝](offline/2006-06-11-shapingba-home-li-yi-photo.md) | 已完成 |
 | 2006-07-23 | 線下（重慶） | [磁器口船上餐廳的漢服講座](offline/2006-07-23-cikou-boat-lecture.md) | 已完成 |
+| 2006-08-26 | 線下（重慶） | [荷塘邊的漢服拍照：地點不詳](offline/2006-08-26-lotus-pond-photos.md) | 已完成 |
 | 2006（約） | 線上 | [一段 QQ 群聊記錄](online/2006-qq-group-chat.md) | 已完成 |
 | 2006-10-04 | 線下（重慶） | [沙坪壩的一次漢服圈聚會](offline/2006-10-04-shapingba-gathering.md) | 已完成 |
 | 2007-04-04 | 線上 | [漢服奧運服飾禮儀倡議](online/2007-hanfu-olympics-initiative.md) | 已完成 |
@@ -65,6 +66,7 @@
 - [沙坪壩家中的漢服小聚：穿漢服買菜做飯（2006 年 6 月 10 日）](offline/2006-06-10-shapingba-home-gathering.md)
 - [沙坪壩家中化妝與漢服禮儀復原拍攝（2006 年 6 月 11 日）](offline/2006-06-11-shapingba-home-li-yi-photo.md)
 - [磁器口船上餐廳的漢服講座（2006 年 7 月 23 日）](offline/2006-07-23-cikou-boat-lecture.md)
+- [荷塘邊的漢服拍照：地點不詳（2006 年 8 月 26 日）](offline/2006-08-26-lotus-pond-photos.md)
 - [重慶沙坪壩的一次漢服圈聚會（2006 年 10 月 4 日）](offline/2006-10-04-shapingba-gathering.md)
 - [2006 年底至 2007 年新加坡交流線索](offline/2006-2007-singapore-contact.md)
 - [媒體報道索引：重慶漢服活動](offline/media-coverage.md)
