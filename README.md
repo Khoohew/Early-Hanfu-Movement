@@ -36,7 +36,6 @@
 | 2006-05-31 | 線下（重慶） | [重慶大學竹林端午活動及兩家媒體報道](offline/2006-05-31-cqu-duanwu-bamboo.md) | 已完成 |
 | 2006-06-10 | 線下（重慶） | [沙坪壩家中的漢服小聚：穿漢服買菜做飯](offline/2006-06-10-shapingba-home-gathering.md) | 已完成 |
 | 2006-06-11 | 線下（重慶） | [沙坪壩家中化妝與漢服禮儀復原拍攝](offline/2006-06-11-shapingba-home-li-yi-photo.md) | 已完成 |
-| 2006-07-16 | 線下（重慶） | [西南大學：漢風日記裡的 7 月 16 日](offline/2006-07-16-southwest-university-visit.md) | 已完成 |
 | 2006-07-23 | 線下（重慶） | [磁器口船上餐廳的漢服講座](offline/2006-07-23-cikou-boat-lecture.md) | 已完成 |
 | 2006（約） | 線上 | [一段 QQ 群聊記錄](online/2006-qq-group-chat.md) | 已完成 |
 | 2006-10-04 | 線下（重慶） | [沙坪壩的一次漢服圈聚會](offline/2006-10-04-shapingba-gathering.md) | 已完成 |
@@ -65,7 +64,6 @@
 - [重慶大學竹林端午節漢服活動及兩家媒體報道（2006 年 5 月 31 日）](offline/2006-05-31-cqu-duanwu-bamboo.md)
 - [沙坪壩家中的漢服小聚：穿漢服買菜做飯（2006 年 6 月 10 日）](offline/2006-06-10-shapingba-home-gathering.md)
 - [沙坪壩家中化妝與漢服禮儀復原拍攝（2006 年 6 月 11 日）](offline/2006-06-11-shapingba-home-li-yi-photo.md)
-- [西南大學：漢風日記裡的 7 月 16 日（2006 年 7 月 16 日）](offline/2006-07-16-southwest-university-visit.md)
 - [磁器口船上餐廳的漢服講座（2006 年 7 月 23 日）](offline/2006-07-23-cikou-boat-lecture.md)
 - [重慶沙坪壩的一次漢服圈聚會（2006 年 10 月 4 日）](offline/2006-10-04-shapingba-gathering.md)
 - [2006 年底至 2007 年新加坡交流線索](offline/2006-2007-singapore-contact.md)
