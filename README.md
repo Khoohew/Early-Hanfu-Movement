@@ -40,6 +40,7 @@
 | 2006-08-26 | 線下（重慶） | [荷塘邊的漢服拍照：地點不詳](offline/2006-08-26-lotus-pond-photos.md) | 已完成 |
 | 2006（約） | 線上 | [一段 QQ 群聊記錄](online/2006-qq-group-chat.md) | 已完成 |
 | 2006-10-04 | 線下（重慶） | [沙坪壩的一次漢服圈聚會](offline/2006-10-04-shapingba-gathering.md) | 已完成 |
+| 2006-10-05 | 線下（重慶） | [老君洞與平頂山祭月及《重慶時報》報道](offline/2006-10-05-pingdingshan-moon-worship.md) | 已完成 |
 | 2007-04-04 | 線上 | [漢服奧運服飾禮儀倡議](online/2007-hanfu-olympics-initiative.md) | 已完成 |
 | 2008-10 | 線上 | [一份聲明建議稿的聯絡經歷](online/2008-statement-draft-liaison.md) | 已完成 |
 
@@ -68,6 +69,7 @@
 - [磁器口船上餐廳的漢服講座（2006 年 7 月 23 日）](offline/2006-07-23-cikou-boat-lecture.md)
 - [荷塘邊的漢服拍照：地點不詳（2006 年 8 月 26 日）](offline/2006-08-26-lotus-pond-photos.md)
 - [重慶沙坪壩的一次漢服圈聚會（2006 年 10 月 4 日）](offline/2006-10-04-shapingba-gathering.md)
+- [老君洞與平頂山祭月：中秋前夜的漢服活動及《重慶時報》報道（2006 年 10 月 5 日）](offline/2006-10-05-pingdingshan-moon-worship.md)
 - [2006 年底至 2007 年新加坡交流線索](offline/2006-2007-singapore-contact.md)
 - [媒體報道索引：重慶漢服活動](offline/media-coverage.md)
 
