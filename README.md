@@ -38,10 +38,10 @@
 | 2006-06-11 | 線下（重慶） | [沙坪壩家中化妝與漢服禮儀復原拍攝](offline/2006-06-11-shapingba-home-li-yi-photo.md) | 已完成 |
 | 2006-07-23 | 線下（重慶） | [磁器口船上餐廳的漢服講座](offline/2006-07-23-cikou-boat-lecture.md) | 已完成 |
 | 2006-08-26 | 線下（重慶） | [荷塘邊的漢服拍照：地點不詳](offline/2006-08-26-lotus-pond-photos.md) | 已完成 |
-| 2006（約） | 線上 | [一段 QQ 群聊記錄](online/2006-qq-group-chat.md) | 已完成 |
 | 2006-10-04 | 線下（重慶） | [沙坪壩的一次漢服圈聚會](offline/2006-10-04-shapingba-gathering.md) | 已完成 |
 | 2006-10-05 | 線下（重慶） | [老君洞與平頂山祭月及《重慶時報》報道](offline/2006-10-05-pingdingshan-moon-worship.md) | 已完成 |
 | 2006-11（約） | 線下（重慶） | [濱江路茶館的漢服文化交流：日期與地點不詳](offline/2006-11-riverside-teahouse-exchange.md) | 已完成 |
+| 2006（約） | 線上 | [一段 QQ 群聊記錄](online/2006-qq-group-chat.md) | 已完成 |
 | 2007-04-04 | 線上 | [漢服奧運服飾禮儀倡議](online/2007-hanfu-olympics-initiative.md) | 已完成 |
 | 2008-10 | 線上 | [一份聲明建議稿的聯絡經歷](online/2008-statement-draft-liaison.md) | 已完成 |
 
