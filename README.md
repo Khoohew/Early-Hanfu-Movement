@@ -42,6 +42,7 @@
 | 2006-10-04 | 線下（重慶） | [沙坪壩的一次漢服圈聚會](offline/2006-10-04-shapingba-gathering.md) | 已完成 |
 | 2006-10-05 | 線下（重慶） | [老君洞與平頂山祭月及《重慶時報》報道](offline/2006-10-05-pingdingshan-moon-worship.md) | 待補紙本 |
 | 2006-10-13 | 線下（重慶） | [《重慶晨報》採訪報道：服裝是傳承文化的載體](offline/2006-10-13-cqcb-interview.md) | 已完成 |
+| 2006-11-02 | 線下（重慶） | [《渝報》採訪報道：「漢學」帶來慢生活](offline/2006-11-02-yubao-interview.md) | 已完成 |
 | 2006-11（約） | 線下（重慶） | [濱江路茶館的漢服文化交流：日期與地點不詳](offline/2006-11-riverside-teahouse-exchange.md) | 已完成 |
 | 2006-12（約） | 線下（重慶） | [通遠門的冬至前後漢服活動：日期不詳](offline/2006-12-tongyuanmen-dongzhi.md) | 已完成 |
 | 2006（約） | 線上 | [一段 QQ 群聊記錄](online/2006-qq-group-chat.md) | 已完成 |
@@ -76,6 +77,7 @@
 - [重慶沙坪壩的一次漢服圈聚會（2006 年 10 月 4 日）](offline/2006-10-04-shapingba-gathering.md)
 - [老君洞與平頂山祭月：中秋前夜的漢服活動及《重慶時報》報道（2006 年 10 月 5 日）](offline/2006-10-05-pingdingshan-moon-worship.md)
 - [《重慶晨報》採訪本人：服裝是傳承文化的載體（2006 年 10 月 13 日見報）](offline/2006-10-13-cqcb-interview.md)
+- [《渝報》採訪本人：「漢學」帶來慢生活（2006 年 11 月 2 日至 8 日第 289 期）](offline/2006-11-02-yubao-interview.md)
 - [濱江路茶館的漢服文化交流：日期與地點不詳（約 2006 年 11 月初）](offline/2006-11-riverside-teahouse-exchange.md)
 - [通遠門的冬至前後漢服活動：日期不詳（約 2006 年 12 月）](offline/2006-12-tongyuanmen-dongzhi.md)
 - [2006 年底至 2007 年新加坡交流線索](offline/2006-2007-singapore-contact.md)
