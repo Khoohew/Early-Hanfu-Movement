@@ -44,9 +44,16 @@
 | 2006-10-05 | 線下（重慶） | [老君洞與平頂山祭月及《重慶時報》報道](offline/2006-10-05-pingdingshan-moon-worship.md) | 待補紙本 |
 | 2006-10-13 | 線下（重慶） | [《重慶晨報》採訪報道：服裝是傳承文化的載體](offline/2006-10-13-cqcb-interview.md) | 已完成 |
 | 2006-11-02 | 線下（重慶） | [《渝報》採訪報道：「漢學」帶來慢生活](offline/2006-11-02-yubao-interview.md) | 已完成 |
+| 2006-11-29 至 2007-01-08 | 線下（重慶、成都） | [藍色的天首次來中國：重慶與成都的漢服旅途](offline/2006-11-29-lansedetian-first-visit.md) | 已完成 |
+| 2006-12-05 | 線下（成都） | [成都室內的一段錄像：有人在廚房做飯](offline/2006-12-05-chengdu-home-video.md) | 已完成 |
+| 2006-12-09 | 線下（成都） | [都江堰的漢服拍照](offline/2006-12-09-dujiangyan.md) | 已完成 |
+| 2006-12-10 | 線下（成都） | [青城山的漢服拍照](offline/2006-12-10-qingchengshan.md) | 已完成 |
+| 2006-12-26 | 線下（重慶） | [鄒容公園：穿玄端拜謁鄒容烈士紀念碑](offline/2006-12-26-zourong-park.md) | 已完成 |
+| 2006-12-31 | 線下（重慶） | [大足石刻：當地漢友接待](offline/2006-12-31-dazu-rock-carvings.md) | 已完成 |
 | 2006-11（約） | 線下（重慶） | [濱江路茶館的漢服文化交流：日期與地點不詳](offline/2006-11-riverside-teahouse-exchange.md) | 已完成 |
 | 2006-12（約） | 線下（重慶） | [通遠門的冬至前後漢服活動：日期不詳](offline/2006-12-tongyuanmen-dongzhi.md) | 已完成 |
 | 2006（約） | 線上 | [一段 QQ 群聊記錄](online/2006-qq-group-chat.md) | 已完成 |
+| 2007-01-02 | 線下（重慶） | [卡拉OK裡的漢友聚會：應在沙坪壩附近](offline/2007-01-02-karaoke-gathering.md) | 已完成 |
 | 2007-04-04 | 線上 | [漢服奧運服飾禮儀倡議](online/2007-hanfu-olympics-initiative.md) | 已完成 |
 | 2008-10 | 線上 | [一份聲明建議稿的聯絡經歷](online/2008-statement-draft-liaison.md) | 已完成 |
 
@@ -80,8 +87,15 @@
 - [老君洞與平頂山祭月：中秋前夜的漢服活動及《重慶時報》報道（2006 年 10 月 5 日）](offline/2006-10-05-pingdingshan-moon-worship.md)
 - [《重慶晨報》採訪本人：服裝是傳承文化的載體（2006 年 10 月 13 日見報）](offline/2006-10-13-cqcb-interview.md)
 - [《渝報》採訪本人：「漢學」帶來慢生活（2006 年 11 月 2 日至 8 日第 289 期）](offline/2006-11-02-yubao-interview.md)
+- [藍色的天第一次來中國：重慶與成都的漢服旅途（2006 年 11 月 29 日至 2007 年 1 月 8 日）](offline/2006-11-29-lansedetian-first-visit.md)
+- [成都室內的一段錄像：有人在廚房做飯（2006 年 12 月 5 日）](offline/2006-12-05-chengdu-home-video.md)
+- [都江堰的漢服拍照（2006 年 12 月 9 日）](offline/2006-12-09-dujiangyan.md)
+- [青城山的漢服拍照（2006 年 12 月 10 日）](offline/2006-12-10-qingchengshan.md)
+- [鄒容公園：穿玄端拜謁鄒容烈士紀念碑（2006 年 12 月 26 日）](offline/2006-12-26-zourong-park.md)
+- [大足石刻：當地漢友花弄影夫妻接待（2006 年 12 月 31 日）](offline/2006-12-31-dazu-rock-carvings.md)
 - [濱江路茶館的漢服文化交流：日期與地點不詳（約 2006 年 11 月初）](offline/2006-11-riverside-teahouse-exchange.md)
 - [通遠門的冬至前後漢服活動：日期不詳（約 2006 年 12 月）](offline/2006-12-tongyuanmen-dongzhi.md)
+- [卡拉OK裡的漢友聚會：應在沙坪壩附近（2007 年 1 月 2 日）](offline/2007-01-02-karaoke-gathering.md)
 - [2006 年底至 2007 年新加坡交流線索](offline/2006-2007-singapore-contact.md)
 - [媒體報道索引：重慶漢服活動](offline/media-coverage.md)
 
