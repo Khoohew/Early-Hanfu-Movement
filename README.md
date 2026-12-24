@@ -54,6 +54,19 @@
 | 2006-12（約） | 線下（重慶） | [通遠門的冬至前後漢服活動：日期不詳](offline/2006-12-tongyuanmen-dongzhi.md) | 已完成 |
 | 2006（約） | 線上 | [一段 QQ 群聊記錄](online/2006-qq-group-chat.md) | 已完成 |
 | 2007-01-02 | 線下（重慶） | [卡拉OK裡的漢友聚會：應在沙坪壩附近](offline/2007-01-02-karaoke-gathering.md) | 已完成 |
+| 2007-02-01 至 02-28 | 線下（新加坡、馬來西亞） | [第一次出國：新加坡與馬來西亞之行](offline/2007-02-01-singapore-malaysia-trip.md) | 已完成 |
+| 2007-02-06 | 線下（馬來西亞） | [過關到新山：漢服步行出境，再飛檳城](offline/2007-02-06-johor-border-penang.md) | 已完成 |
+| 2007-02-07 | 線下（馬來西亞） | [檳城升旗山一帶的漢服照片](offline/2007-02-07-penang-hill.md) | 已完成 |
+| 2007-02-09 | 線下（馬來西亞） | [馬六甲：大宋三忠宮祭拜與迷你馬來西亞](offline/2007-02-09-malacca-sanzhonggong.md) | 已完成 |
+| 2007-02-11 | 線下（馬來西亞） | [馬六甲市區漫遊](offline/2007-02-11-malacca-wandering.md) | 已完成 |
+| 2007-02-12 | 線下（馬來西亞） | [馬六甲：孔教會與客家公會](offline/2007-02-12-malacca-confucian-hakka.md) | 已完成 |
+| 2007-02-14 | 線下（新加坡） | [夜裡在老狐狸家的漢服合影](offline/2007-02-14-singapore-night-hanfu.md) | 已完成 |
+| 2007-02-16 | 線下（新加坡） | [春到河畔：夜裡的燈會與魚尾獅](offline/2007-02-16-spring-river-hongbao.md) | 已完成 |
+| 2007-02-17 | 線下（新加坡） | [晚晴園門口的漢服照](offline/2007-02-17-wanqingyuan-gate.md) | 已完成 |
+| 2007-02-21 | 線下（新加坡） | [晚晴園與緬甸玉佛寺，晚上鴛鴦樓](offline/2007-02-21-wanqingyuan-jade-buddha.md) | 已完成 |
+| 2007-02-24 | 線下（新加坡） | [鴛鴦樓漢服撈魚生及《聯合早報》報道](offline/2007-02-24-singapore-laoyusheng-zaobao.md) | 已完成 |
+| 2007-02-25 | 線下（新加坡） | [聖淘沙](offline/2007-02-25-sentosa.md) | 已完成 |
+| 2007-02-26 | 線下（新加坡） | [天福宮夜晚](offline/2007-02-26-thian-hock-keng.md) | 已完成 |
 | 2007-03-31 | 線下（重慶） | [重慶花朝節：露臺上的漢服聚會，地點不詳](offline/2007-03-31-chongqing-huazhao.md) | 已完成 |
 | 2007-04-04 | 線上 | [漢服奧運服飾禮儀倡議](online/2007-hanfu-olympics-initiative.md) | 已完成 |
 | 2008-10 | 線上 | [一份聲明建議稿的聯絡經歷](online/2008-statement-draft-liaison.md) | 已完成 |
@@ -97,6 +110,19 @@
 - [濱江路茶館的漢服文化交流：日期與地點不詳（約 2006 年 11 月初）](offline/2006-11-riverside-teahouse-exchange.md)
 - [通遠門的冬至前後漢服活動：日期不詳（約 2006 年 12 月）](offline/2006-12-tongyuanmen-dongzhi.md)
 - [卡拉OK裡的漢友聚會：應在沙坪壩附近（2007 年 1 月 2 日）](offline/2007-01-02-karaoke-gathering.md)
+- [第一次出國：新加坡與馬來西亞之行（2007 年 2 月）](offline/2007-02-01-singapore-malaysia-trip.md)
+- [過關到新山：漢服步行出境，再飛檳城（2007 年 2 月 6 日）](offline/2007-02-06-johor-border-penang.md)
+- [檳城升旗山一帶的漢服照片（2007 年 2 月 7 日）](offline/2007-02-07-penang-hill.md)
+- [馬六甲：大宋三忠宮漢服祭拜與迷你馬來西亞（2007 年 2 月 9 日）](offline/2007-02-09-malacca-sanzhonggong.md)
+- [馬六甲市區漫遊（2007 年 2 月 11 日）](offline/2007-02-11-malacca-wandering.md)
+- [馬六甲：木橋、孔教會與客家公會（2007 年 2 月 12 日）](offline/2007-02-12-malacca-confucian-hakka.md)
+- [回到新加坡：夜裡在老狐狸家的漢服合影（2007 年 2 月 14 日）](offline/2007-02-14-singapore-night-hanfu.md)
+- [春到河畔：夜裡的燈會、魚尾獅與財神（2007 年 2 月 16 日）](offline/2007-02-16-spring-river-hongbao.md)
+- [晚晴園門口的漢服照（2007 年 2 月 17 日，除夕）](offline/2007-02-17-wanqingyuan-gate.md)
+- [晚晴園與緬甸玉佛寺，晚上去鴛鴦樓（2007 年 2 月 21 日）](offline/2007-02-21-wanqingyuan-jade-buddha.md)
+- [鴛鴦樓漢服撈魚生、斗母宮、春到河畔及《聯合早報》報道（2007 年 2 月 24 日）](offline/2007-02-24-singapore-laoyusheng-zaobao.md)
+- [聖淘沙（2007 年 2 月 25 日）](offline/2007-02-25-sentosa.md)
+- [天福宮夜晚（2007 年 2 月 26 日）](offline/2007-02-26-thian-hock-keng.md)
 - [重慶花朝節：露臺上的漢服聚會，地點不詳（2007 年 3 月 31 日）](offline/2007-03-31-chongqing-huazhao.md)
 - [2006 年底至 2007 年新加坡交流線索](offline/2006-2007-singapore-contact.md)
 - [媒體報道索引：重慶漢服活動](offline/media-coverage.md)
