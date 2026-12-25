@@ -53,7 +53,7 @@
 | 2006-11（約） | 線下（重慶） | [濱江路茶館的漢服文化交流：日期與地點不詳](offline/2006-11-riverside-teahouse-exchange.md) | 已完成 |
 | 2006-12（約） | 線下（重慶） | [通遠門的冬至前後漢服活動：日期不詳](offline/2006-12-tongyuanmen-dongzhi.md) | 已完成 |
 | 2006（約） | 線上 | [一段 QQ 群聊記錄](online/2006-qq-group-chat.md) | 已完成 |
-| 2007-01-02 | 線下（重慶） | [卡拉OK裡的漢友聚會：應在沙坪壩附近](offline/2007-01-02-karaoke-gathering.md) | 已完成 |
+| 2007-01-02 | 線下（重慶） | [卡拉OK裡的漢友聚會：沙坪壩音樂龍](offline/2007-01-02-karaoke-gathering.md) | 已完成 |
 | 2007-02-01 至 02-28 | 線下（新加坡、馬來西亞） | [第一次出國：新加坡與馬來西亞之行](offline/2007-02-01-singapore-malaysia-trip.md) | 已完成 |
 | 2007-02-06 | 線下（馬來西亞） | [過關到新山：漢服步行出境，再飛檳城](offline/2007-02-06-johor-border-penang.md) | 已完成 |
 | 2007-02-07 | 線下（馬來西亞） | [檳城升旗山一帶的漢服照片](offline/2007-02-07-penang-hill.md) | 已完成 |
@@ -109,7 +109,7 @@
 - [大足石刻：當地漢友花弄影夫妻接待（2006 年 12 月 31 日）](offline/2006-12-31-dazu-rock-carvings.md)
 - [濱江路茶館的漢服文化交流：日期與地點不詳（約 2006 年 11 月初）](offline/2006-11-riverside-teahouse-exchange.md)
 - [通遠門的冬至前後漢服活動：日期不詳（約 2006 年 12 月）](offline/2006-12-tongyuanmen-dongzhi.md)
-- [卡拉OK裡的漢友聚會：應在沙坪壩附近（2007 年 1 月 2 日）](offline/2007-01-02-karaoke-gathering.md)
+- [卡拉OK裡的漢友聚會：沙坪壩的音樂龍（2007 年 1 月 2 日）](offline/2007-01-02-karaoke-gathering.md)
 - [第一次出國：新加坡與馬來西亞之行（2007 年 2 月）](offline/2007-02-01-singapore-malaysia-trip.md)
 - [過關到新山：漢服步行出境，再飛檳城（2007 年 2 月 6 日）](offline/2007-02-06-johor-border-penang.md)
 - [檳城升旗山一帶的漢服照片（2007 年 2 月 7 日）](offline/2007-02-07-penang-hill.md)
