@@ -58,7 +58,7 @@
 
 > 整理：Claude｜日期：2026-12-25。公曆與農曆為我換算；「游記（原文）」是上面游記的對應行；「本人說明」是本人的講述。
 
-| 日期&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 游記（原文） | 本人說明與照片 |
+| 日期&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 游記（原文）&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | 本人說明與照片&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 |:---|:---|:---|
 | 2月1日&nbsp;週四<br>臘月十四 | 十四日：南洋理工大學 | — |
 | 2月2日&nbsp;週五<br>臘月十五 | 十五日：途徑 蘇丹回教堂 | — |
