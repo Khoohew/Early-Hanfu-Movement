@@ -124,7 +124,6 @@
 - [聖淘沙（2007 年 2 月 25 日）](offline/2007-02-25-sentosa.md)
 - [天福宮夜晚（2007 年 2 月 26 日）](offline/2007-02-26-thian-hock-keng.md)
 - [重慶花朝節：露臺上的漢服聚會，地點不詳（2007 年 3 月 31 日）](offline/2007-03-31-chongqing-huazhao.md)
-- [2006 年底至 2007 年新加坡交流線索](offline/2006-2007-singapore-contact.md)
 - [媒體報道索引：重慶漢服活動](offline/media-coverage.md)
 
 ### 二、網絡活動與線上交流
